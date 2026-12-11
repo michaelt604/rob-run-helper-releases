@@ -1,12 +1,46 @@
 # Rob Run Helper
 
-A small companion app for the game Rob Run on Windows. It sits in the system tray while you play.
-
-- **Collection highlights.** When your inventory or a container is open, items that belong to a collection set get a thin box in their rarity colour.
-- **Timers.** Grow room, reactor, freezer and workbench timers start on their own and show as small pills on screen.
-- **It only looks.** The app reads the screen and the game's own log file. It never touches the game.
+A small companion app for the game Rob Run on Windows. It sits in the system tray while you play, and it only looks: it reads the screen and the game's own log file, and never touches the game.
 
 This is a beta made by a player, not by the game's developers.
+
+## Collection highlights
+
+Open your bag or a container and every item that belongs to a collection set gets a thin box in its rarity colour.
+
+![Collection items boxed in the inventory](images/highlights.png)
+
+Pick which rarities to box, and how the box looks.
+
+<img src="images/rarity-filters.png" alt="Rarity filters" width="340">
+
+## Timers that start themselves
+
+Harvest a grow room, load the reactor or freezer, use a Cargo Workbench or collect settlement tax, and the timer starts on its own. Timers sit under the minimap and you get a notification when one is ready.
+
+<img src="images/timers-in-game.png" alt="Timers under the minimap" width="420">
+
+![Timers page](images/timers.png)
+
+## Calculators
+
+**Grow room.** Lay out your tables, bushes and upgrades to see grow time and earnings.
+
+![Grow room page](images/grow-room.png)
+
+**Chem Lab.** Reactor and freezer tiers, reagents and add-ons, with what a batch makes and how long it takes.
+
+![Chem Lab page](images/chem-lab.png)
+
+**Jail time.** What you would get if caught.
+
+![Jail time page](images/jail-time.png)
+
+## Settings
+
+Timers on screen, notifications and auto-update each have a switch. Tabs can be dragged into the order you like.
+
+![Settings page](images/settings.png)
 
 ## Install
 
